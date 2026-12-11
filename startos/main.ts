@@ -47,13 +47,13 @@ export const main = sdk.setupMain(async ({ effects }) => {
     { imageId: 'public-pool' },
     sdk.Mounts.of()
       .mountVolume({
-        volumeId: 'main',
+        volume: sdk.volumes.main,
         subpath: 'mainnet',
         mountpoint: '/public-pool/DB',
         readonly: false,
       })
       .mountVolume({
-        volumeId: 'main',
+        volume: sdk.volumes.main,
         subpath: '.env',
         mountpoint: '/public-pool/.env',
         readonly: true,

@@ -1,18 +1,18 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.2.5:27',
+  version: '0.2.5:28',
   releaseNotes: {
     en_US:
-      "Update Bitcoin first: Public Pool can now read only Bitcoin's RPC credential, not its data directory or wallets.",
+      'Public Pool stops without waiting for a running health check to finish.',
     es_ES:
-      'Actualiza Bitcoin primero: Public Pool ahora solo puede leer la credencial RPC de Bitcoin, no su directorio de datos ni sus billeteras.',
+      'Public Pool se detiene sin esperar a que termine una comprobación de estado en curso.',
     de_DE:
-      'Aktualisiere zuerst Bitcoin: Public Pool kann jetzt nur noch die RPC-Zugangsdaten von Bitcoin lesen, nicht sein Datenverzeichnis oder seine Wallets.',
+      'Public Pool wird beendet, ohne auf den Abschluss einer laufenden Statusprüfung zu warten.',
     pl_PL:
-      'Najpierw zaktualizuj Bitcoin: Public Pool może teraz odczytać tylko poświadczenie RPC Bitcoina, a nie jego katalog danych ani portfele.',
+      'Public Pool zatrzymuje się bez czekania na zakończenie trwającego sprawdzania stanu.',
     fr_FR:
-      "Mettez d'abord Bitcoin à jour : Public Pool ne peut désormais lire que l'identifiant RPC de Bitcoin, et non son répertoire de données ni ses portefeuilles.",
+      'Public Pool s’arrête sans attendre la fin d’une vérification d’état en cours.',
   },
   migrations: {
     up: async () => {},
